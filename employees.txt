@@ -1,0 +1,1 @@
+[{'Employee_ID': 1009, 'Salary': 40000.0, 'Department': 'FINANCE', 'Name': 'anshika', 'Age': 34, 'Email': '@gmail.com'}, {'Employee_ID': 1001, 'Salary': 2000.0, 'Department': 'it', 'Name': 'anshi', 'Age': 21, 'Email': 'vu@gmail.com'}]
